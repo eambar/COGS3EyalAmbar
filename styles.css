@@ -1,0 +1,41 @@
+/* You can move this into css/styles.css later */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.hero {
+  background: #f7fafc;
+  padding: 4rem 0 3rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-weight: 700;
+}
+
+.section-title {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.testimonial-card {
+  border: 1px solid babysblue;
+  border-radius: .75rem;
+  padding: 1.5rem;
+  height: 100%;
+  background-color: #ffffff;
+}
+
+.testimonial-name {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+footer {
+  padding: 2rem 0;
+  background: #1a202c;
+  color: #e2e8f0;
+  text-align: center;
+  margin-top: 3rem;
+}
